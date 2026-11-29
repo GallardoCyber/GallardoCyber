@@ -18,7 +18,7 @@ and how I'd investigate further.
 ![image_alt](https://github.com/GallardoCyber/GallardoCyber/blob/d542caad43d00bb03792e9c5d7dbd3492ea50a3c/20261026_220238.jpg)
 
 ## My Cybersecurity Home Lab
-![Home Lab]([images/20261108_143343.jpg](https://github.com/GallardoCyber/GallardoCyber/blob/main/images/20261108_143341.jpg)
+![image_alt]([images/20261108_143343.jpg](https://github.com/GallardoCyber/GallardoCyber/blob/main/images/20261108_143341.jpg)
 
 <!--
 **GallardoCyber/GallardoCyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
